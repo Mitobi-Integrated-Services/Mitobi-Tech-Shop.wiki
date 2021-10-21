@@ -1,0 +1,20 @@
+Welcome to the Mitobi-Tech-Shop wiki!
+We use Slack as our primary communication tool for contributors. You must read our Code of Conduct before taking the next steps to join. Please note that we will not add you to our Slack workspace if your violate our Code of Conduct in your introductory email.
+
+Steps to Join
+Email us at toyin@mitobiltd.com - tell us about yourself and what you're interested in working on.
+If you want to contribute to our project via GitHub, also let us know your username so we can add you to the organization. After that, you are free to assign yourself to the issue you expressed interest in!
+We'll send you an invitation to join our Slack team and, if it applies to you, add you to our GitHub organization.
+Once you accept the invite, you'll be automatically added to the #general and #introduction channels. Depending on what you shared with us in your email, we'll also add you to channels related to your interest area for contributing.
+Feel free to introduce yourself in #introduction, but know it's not mandatory.
+We recommend that you put your preferred pronoun in the full name field of your Slack profile e.g. Full name: Julia Nguyen (she/her). Otherwise, you will be referred to by your first name or username instead of using pronouns.
+Slack Code of Conduct
+Our Code of Conduct applies to Slack as well.
+Please review our Feedback Guidelines for giving effective feedback on our project.
+In Slack channels, we encourage the use of threads when a conversation about a topic goes back and forth.
+Use @here and @channel only if you want to communicate something to the entire channel.
+Use @everyone only if you want to communicate something to ALL of our contributors.
+If a one-on-one conversation is going on for a long time in a channel, please take it to a direct message conversation.
+Be mindful of pronouns and gendered language. Use the preferred pronouns indicated in someone's Slack profile, otherwise, use their first name or username. Instead of saying "guys" or other words that imply gender, use words like "everyone", "y'all", or "folks" to describe a group of people.
+As a mental health project, we should also be mindful of the language we use to describe mental health and mental illness. For instance, using words like "crazy", "retarded", and "mental" to describe someone's mental health state is incredibly stigmatizing.
+Don't post articles, images, videos, and other media that violate our Code of Conduct
